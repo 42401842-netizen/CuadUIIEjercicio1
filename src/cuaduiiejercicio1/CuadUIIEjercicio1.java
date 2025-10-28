@@ -18,12 +18,11 @@ public class CuadUIIEjercicio1 {
     int salarioNeto;
     
     int pagoXHoras = 20, horasTrabajadas = 35;
-    if (horasTrabajadas >= 40){
-	salarioNeto = (pagoXHoras * horasTrabajadas) + 500;
-    }else{
-        salarioNeto = pagoXHoras * horasTrabajadas;
-    }
-    System.out.println( "El salario del empleado es " + salarioNeto);
+    salarioNeto = (horasTrabajadas >= 40) 
+    ? (pagoXHoras * horasTrabajadas) + 500 
+    : (pagoXHoras * horasTrabajadas);
+
+    System.out.println("El salario del empleado es " + salarioNeto);
 
     }//Cierra main 
     
